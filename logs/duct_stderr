@@ -1,0 +1,392 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:06:42,458 [    INFO] Validating 359 files
+2026-12-18 13:06:53,174 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:53,694 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:53,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:53,957 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:53,995 [    INFO] [1/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-13r0o84_behavior.nwb: 8 issues
+2026-12-18 13:06:54,003 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:54,023 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:54,033 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:54,243 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:06:54,460 [    INFO] [2/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191109_obj-1vza59r_behavior.nwb: 8 issues
+2026-12-18 13:06:54,522 [    INFO] [3/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-a6wdqr_behavior.nwb: 8 issues
+2026-12-18 13:06:54,735 [    INFO] [4/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-frelsg_behavior.nwb: 8 issues
+2026-12-18 13:06:54,803 [    INFO] [5/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-2w6gp1_behavior.nwb: 7 issues
+2026-12-18 13:06:54,839 [    INFO] [6/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-2uhsu2_behavior.nwb: 8 issues
+2026-12-18 13:06:54,960 [    INFO] [7/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-81sba0_behavior.nwb: 8 issues
+2026-12-18 13:06:54,983 [    INFO] [8/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-16hvwd0_behavior.nwb: 8 issues
+2026-12-18 13:06:56,228 [    INFO] [9/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-1ctc47_behavior.nwb: 8 issues
+2026-12-18 13:06:56,836 [    INFO] [10/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-52mlk3_behavior.nwb: 8 issues
+2026-12-18 13:06:56,931 [    INFO] [11/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1flyl8s_behavior.nwb: 8 issues
+2026-12-18 13:06:56,935 [    INFO] [12/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-15gsah4_behavior.nwb: 8 issues
+2026-12-18 13:06:57,353 [    INFO] [13/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1si63m5_behavior.nwb: 8 issues
+2026-12-18 13:06:57,356 [    INFO] [14/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-ha3lm_behavior.nwb: 8 issues
+2026-12-18 13:06:57,650 [    INFO] [15/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-ba40cy_behavior.nwb: 8 issues
+2026-12-18 13:06:57,682 [    INFO] [16/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191109_obj-19xv3kg_behavior.nwb: 8 issues
+2026-12-18 13:06:58,686 [    INFO] [17/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191109_obj-1rmqzh5_behavior.nwb: 8 issues
+2026-12-18 13:06:59,177 [    INFO] [18/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-1uw0l66_behavior.nwb: 8 issues
+2026-12-18 13:06:59,284 [    INFO] [19/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1cmult0_behavior.nwb: 8 issues
+2026-12-18 13:06:59,380 [    INFO] [20/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-dhzouj_behavior.nwb: 8 issues
+2026-12-18 13:06:59,602 [    INFO] [21/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1k8u0ds_behavior.nwb: 8 issues
+2026-12-18 13:06:59,761 [    INFO] [22/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-b0u587_behavior.nwb: 8 issues
+2026-12-18 13:07:00,036 [    INFO] [23/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-mr03fe_behavior.nwb: 8 issues
+2026-12-18 13:07:00,309 [    INFO] [24/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-1or8t74_behavior.nwb: 8 issues
+2026-12-18 13:07:01,282 [    INFO] [25/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-1e3goyb_behavior.nwb: 8 issues
+2026-12-18 13:07:01,367 [    INFO] [26/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191111_obj-gyem6r_behavior.nwb: 8 issues
+2026-12-18 13:07:01,722 [    INFO] [27/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1fbh4v5_behavior.nwb: 8 issues
+2026-12-18 13:07:01,916 [    INFO] [28/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-1ifr11m_behavior.nwb: 8 issues
+2026-12-18 13:07:02,112 [    INFO] [29/359] sub-Jasmine/sub-Jasmine_ses-20190502_behavior.nwb: 8 issues
+2026-12-18 13:07:02,130 [    INFO] [30/359] sub-Ford Prefect/sub-Ford Prefect_ses-20191110_obj-dvgse4_behavior.nwb: 8 issues
+2026-12-18 13:07:02,353 [    INFO] [31/359] sub-Jasmine/sub-Jasmine_ses-20190501_behavior.nwb: 8 issues
+2026-12-18 13:07:02,670 [    INFO] [32/359] sub-Jasmine/sub-Jasmine_ses-20190509_behavior.nwb: 8 issues
+2026-12-18 13:07:03,536 [    INFO] [33/359] sub-Jasmine/sub-Jasmine_ses-20190503_behavior.nwb: 8 issues
+2026-12-18 13:07:03,620 [    INFO] [34/359] sub-Jasmine/sub-Jasmine_ses-20190512_behavior.nwb: 8 issues
+2026-12-18 13:07:04,583 [    INFO] [35/359] sub-npI4/sub-npI4_ses-20190421_behavior.nwb: 7 issues
+2026-12-18 13:07:05,121 [    INFO] [36/359] sub-npI4/sub-npI4_ses-20190423_behavior.nwb: 7 issues
+2026-12-18 13:07:07,735 [    INFO] [37/359] sub-npI1/sub-npI1_ses-20190416_behavior.nwb: 7 issues
+2026-12-18 13:07:21,547 [    INFO] [38/359] sub-npI1/sub-npI1_ses-20190416_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:07:23,203 [    INFO] [39/359] sub-npI1/sub-npI1_ses-20190414_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:07:24,186 [    INFO] [40/359] sub-npI4/sub-npI4_ses-20190421_obj-1h2xem6_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:07:24,188 [    INFO] [41/359] sub-npI1/sub-npI1_ses-20190415_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:07:24,651 [    INFO] [42/359] sub-npI4/sub-npI4_ses-20190421_obj-1yyd867_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:07:25,181 [    INFO] [43/359] sub-npI4/sub-npI4_ses-20190423_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:07:25,251 [    INFO] [44/359] sub-npI1/sub-npI1_ses-20190413_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:07:27,661 [    INFO] [45/359] sub-Reeves/sub-Reeves_ses-20190717_behavior.nwb: 8 issues
+2026-12-18 13:07:27,731 [    INFO] [46/359] sub-Reeves/sub-Reeves_ses-20190805_behavior.nwb: 8 issues
+2026-12-18 13:07:27,824 [    INFO] [47/359] sub-Lupine/sub-Lupine_ses-20190125_behavior.nwb: 8 issues
+2026-12-18 13:07:27,845 [    INFO] [48/359] sub-Reeves/sub-Reeves_ses-20190820_behavior.nwb: 8 issues
+2026-12-18 13:07:27,895 [    INFO] [49/359] sub-npI1/sub-npI1_ses-20190415_behavior.nwb: 7 issues
+2026-12-18 13:07:28,020 [    INFO] [50/359] sub-Reeves/sub-Reeves_ses-20190725_behavior.nwb: 8 issues
+2026-12-18 13:07:28,047 [    INFO] [51/359] sub-Reeves/sub-Reeves_ses-20190718_behavior.nwb: 8 issues
+2026-12-18 13:07:28,056 [    INFO] [52/359] sub-Reeves/sub-Reeves_ses-20190715_behavior.nwb: 8 issues
+2026-12-18 13:07:29,652 [    INFO] [53/359] sub-Reeves/sub-Reeves_ses-20190804_behavior.nwb: 8 issues
+2026-12-18 13:07:30,060 [    INFO] [54/359] sub-Reeves/sub-Reeves_ses-20190806_behavior.nwb: 7 issues
+2026-12-18 13:07:30,164 [    INFO] [55/359] sub-Reeves/sub-Reeves_ses-20190811_behavior.nwb: 8 issues
+2026-12-18 13:07:30,433 [    INFO] [56/359] sub-Reeves/sub-Reeves_ses-20190828_behavior.nwb: 8 issues
+2026-12-18 13:07:30,509 [    INFO] [57/359] sub-Reeves/sub-Reeves_ses-20190723_behavior.nwb: 8 issues
+2026-12-18 13:07:30,703 [    INFO] [58/359] sub-Reeves/sub-Reeves_ses-20190807_behavior.nwb: 8 issues
+2026-12-18 13:07:30,772 [    INFO] [59/359] sub-Reeves/sub-Reeves_ses-20190716_behavior.nwb: 8 issues
+2026-12-18 13:07:30,812 [    INFO] [60/359] sub-Reeves/sub-Reeves_ses-20190813_behavior.nwb: 7 issues
+2026-12-18 13:07:32,012 [    INFO] [61/359] sub-Reeves/sub-Reeves_ses-20190925_behavior.nwb: 8 issues
+2026-12-18 13:07:32,367 [    INFO] [62/359] sub-Reeves/sub-Reeves_ses-20190729_behavior.nwb: 8 issues
+2026-12-18 13:07:32,512 [    INFO] [63/359] sub-Reeves/sub-Reeves_ses-20190930_behavior.nwb: 8 issues
+2026-12-18 13:07:32,631 [    INFO] [64/359] sub-Reeves/sub-Reeves_ses-20190722_behavior.nwb: 8 issues
+2026-12-18 13:07:32,814 [    INFO] [65/359] sub-Reeves/sub-Reeves_ses-20190819_behavior.nwb: 8 issues
+2026-12-18 13:07:33,126 [    INFO] [66/359] sub-Reeves/sub-Reeves_ses-20190724_behavior.nwb: 8 issues
+2026-12-18 13:07:33,152 [    INFO] [67/359] sub-Reeves/sub-Reeves_ses-20190721_behavior.nwb: 8 issues
+2026-12-18 13:07:33,306 [    INFO] [68/359] sub-Reeves/sub-Reeves_ses-20190730_behavior.nwb: 8 issues
+2026-12-18 13:07:34,241 [    INFO] [69/359] sub-Rose/sub-Rose_ses-20190501_behavior.nwb: 8 issues
+2026-12-18 13:07:34,538 [    INFO] [70/359] sub-Rose/sub-Rose_ses-20190502_behavior.nwb: 8 issues
+2026-12-18 13:07:34,831 [    INFO] [71/359] sub-Rose/sub-Rose_ses-20190430_behavior.nwb: 8 issues
+2026-12-18 13:07:34,993 [    INFO] [72/359] sub-Rose/sub-Rose_ses-20190426_behavior.nwb: 8 issues
+2026-12-18 13:07:35,278 [    INFO] [73/359] sub-Rose/sub-Rose_ses-20190424_behavior.nwb: 8 issues
+2026-12-18 13:07:35,465 [    INFO] [74/359] sub-Rose/sub-Rose_ses-20190425_behavior.nwb: 8 issues
+2026-12-18 13:07:35,622 [    INFO] [75/359] sub-Azalea/sub-Azalea_ses-20190309_behavior.nwb: 8 issues
+2026-12-18 13:07:35,922 [    INFO] [76/359] sub-Azalea/sub-Azalea_ses-20190129_behavior.nwb: 8 issues
+2026-12-18 13:07:36,779 [    INFO] [77/359] sub-Carnation/sub-Carnation_ses-20190513_behavior.nwb: 8 issues
+2026-12-18 13:07:36,873 [    INFO] [78/359] sub-Carnation/sub-Carnation_ses-20190522_behavior.nwb: 7 issues
+2026-12-18 13:07:37,315 [    INFO] [79/359] sub-Carnation/sub-Carnation_ses-20190523_behavior.nwb: 8 issues
+2026-12-18 13:07:37,531 [    INFO] [80/359] sub-James/sub-James_ses-20191108_obj-d6v96a_behavior.nwb: 8 issues
+2026-12-18 13:07:37,833 [    INFO] [81/359] sub-James/sub-James_ses-20191108_obj-11bx9ei_behavior.nwb: 8 issues
+2026-12-18 13:07:38,089 [    INFO] [82/359] sub-James/sub-James_ses-20191108_obj-ob0ern_behavior.nwb: 8 issues
+2026-12-18 13:07:38,111 [    INFO] [83/359] sub-James/sub-James_ses-20191108_obj-1oyr2x3_behavior.nwb: 8 issues
+2026-12-18 13:07:38,606 [    INFO] [84/359] sub-James/sub-James_ses-20191108_obj-1bmphfb_behavior.nwb: 8 issues
+2026-12-18 13:07:39,232 [    INFO] [85/359] sub-James/sub-James_ses-20191108_obj-1er4sb0_behavior.nwb: 8 issues
+2026-12-18 13:07:39,390 [    INFO] [86/359] sub-James/sub-James_ses-20191108_obj-cn48m9_behavior.nwb: 8 issues
+2026-12-18 13:07:39,891 [    INFO] [87/359] sub-James/sub-James_ses-20191108_obj-1979bv1_behavior.nwb: 8 issues
+2026-12-18 13:07:40,179 [    INFO] [88/359] sub-James/sub-James_ses-20191108_obj-hlgdvi_behavior.nwb: 8 issues
+2026-12-18 13:07:40,455 [    INFO] [89/359] sub-James/sub-James_ses-20191108_obj-3hb5ph_behavior.nwb: 8 issues
+2026-12-18 13:07:40,506 [    INFO] [90/359] sub-James/sub-James_ses-20191108_obj-xgb5n6_behavior.nwb: 8 issues
+2026-12-18 13:07:40,565 [    INFO] [91/359] sub-James/sub-James_ses-20191108_obj-110a7rm_behavior.nwb: 8 issues
+2026-12-18 13:07:40,879 [    INFO] [92/359] sub-James/sub-James_ses-20191108_obj-1e7amix_behavior.nwb: 8 issues
+2026-12-18 13:07:41,788 [    INFO] [93/359] sub-Crocus/sub-Crocus_ses-20190129_behavior.nwb: 8 issues
+2026-12-18 13:07:41,924 [    INFO] [94/359] sub-Crocus/sub-Crocus_ses-20190208_behavior.nwb: 8 issues
+2026-12-18 13:07:42,582 [    INFO] [95/359] sub-npJ3/sub-npJ3_ses-20190504_behavior.nwb: 3 issues
+2026-12-18 13:07:42,841 [    INFO] [96/359] sub-Ella/sub-Ella_ses-20190413_behavior.nwb: 8 issues
+2026-12-18 13:07:43,022 [    INFO] [97/359] sub-Ella/sub-Ella_ses-20190131_behavior.nwb: 8 issues
+2026-12-18 13:07:43,118 [    INFO] [98/359] sub-Ella/sub-Ella_ses-20191105_behavior.nwb: 8 issues
+2026-12-18 13:07:43,778 [    INFO] [99/359] sub-Ella/sub-Ella_ses-20190115_behavior.nwb: 8 issues
+2026-12-18 13:07:44,024 [    INFO] [100/359] sub-Ella/sub-Ella_ses-20190127_behavior.nwb: 8 issues
+2026-12-18 13:07:44,635 [    INFO] [101/359] sub-Ella/sub-Ella_ses-20191103_behavior.nwb: 8 issues
+2026-12-18 13:07:44,760 [    INFO] [102/359] sub-Ella/sub-Ella_ses-20191216_behavior.nwb: 8 issues
+2026-12-18 13:08:00,044 [    INFO] [103/359] sub-npJ3/sub-npJ3_ses-20190504_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:01,768 [    INFO] [104/359] sub-npJ3/sub-npJ3_ses-20190506_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:01,923 [    INFO] [105/359] sub-Ella/sub-Ella_ses-20190406_behavior.nwb: 8 issues
+2026-12-18 13:08:04,043 [    INFO] [106/359] sub-Ella/sub-Ella_ses-20190113_behavior.nwb: 8 issues
+2026-12-18 13:08:04,256 [    INFO] [107/359] sub-Ella/sub-Ella_ses-20190416_behavior.nwb: 8 issues
+2026-12-18 13:08:04,277 [    INFO] [108/359] sub-Ella/sub-Ella_ses-20190402_behavior.nwb: 8 issues
+2026-12-18 13:08:04,371 [    INFO] [109/359] sub-Ella/sub-Ella_ses-20191104_behavior.nwb: 8 issues
+2026-12-18 13:08:04,461 [    INFO] [110/359] sub-Ella/sub-Ella_ses-20191204_behavior.nwb: 8 issues
+2026-12-18 13:08:04,652 [    INFO] [111/359] sub-Ella/sub-Ella_ses-20191110_behavior.nwb: 8 issues
+2026-12-18 13:08:04,673 [    INFO] [112/359] sub-Ella/sub-Ella_ses-20191111_behavior.nwb: 8 issues
+2026-12-18 13:08:04,756 [    INFO] [113/359] sub-Ella/sub-Ella_ses-20191029_behavior.nwb: 8 issues
+2026-12-18 13:08:06,310 [    INFO] [114/359] sub-Ella/sub-Ella_ses-20190409_behavior.nwb: 8 issues
+2026-12-18 13:08:06,346 [    INFO] [115/359] sub-Ella/sub-Ella_ses-20190414_behavior.nwb: 8 issues
+2026-12-18 13:08:06,779 [    INFO] [116/359] sub-Ella/sub-Ella_ses-20190108_behavior.nwb: 8 issues
+2026-12-18 13:08:06,858 [    INFO] [117/359] sub-Ella/sub-Ella_ses-20190408_behavior.nwb: 8 issues
+2026-12-18 13:08:06,945 [    INFO] [118/359] sub-Ella/sub-Ella_ses-20191218_behavior.nwb: 8 issues
+2026-12-18 13:08:07,056 [    INFO] [119/359] sub-Ella/sub-Ella_ses-20191030_behavior.nwb: 8 issues
+2026-12-18 13:08:07,096 [    INFO] [120/359] sub-Ella/sub-Ella_ses-20190102_behavior.nwb: 8 issues
+2026-12-18 13:08:07,468 [    INFO] [121/359] sub-npJ2/sub-npJ2_ses-20190511_behavior.nwb: 3 issues
+2026-12-18 13:08:09,585 [    INFO] [122/359] sub-npJ1/sub-npJ1_ses-20190523_behavior.nwb: 7 issues
+2026-12-18 13:08:10,108 [    INFO] [123/359] sub-npJ5/sub-npJ5_ses-20190505_behavior.nwb: 7 issues
+2026-12-18 13:08:21,231 [    INFO] [124/359] sub-npJ2/sub-npJ2_ses-20190511_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:25,058 [    INFO] [125/359] sub-npJ1/sub-npJ1_ses-20190523_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:08:25,525 [    INFO] [126/359] sub-npJ5/sub-npJ5_ses-20190505_obj-10plzqh_behavior+ecephys.nwb: 8 issues
+2026-12-18 13:08:25,915 [    INFO] [127/359] sub-npJ5/sub-npJ5_ses-20190505_obj-1ti12l8_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:25,950 [    INFO] [128/359] sub-npJ2/sub-npJ2_ses-20190512_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:27,485 [    INFO] [129/359] sub-npJ1/sub-npJ1_ses-20190521_behavior+ecephys.nwb: 5 issues
+2026-12-18 13:08:28,145 [    INFO] [130/359] sub-Pinky/sub-Pinky_ses-20191105_obj-1t01o0s_behavior.nwb: 8 issues
+2026-12-18 13:08:28,724 [    INFO] [131/359] sub-Pinky/sub-Pinky_ses-20191105_obj-179zicd_behavior.nwb: 8 issues
+2026-12-18 13:08:29,779 [    INFO] [132/359] sub-Pinky/sub-Pinky_ses-20191105_obj-1jopius_behavior.nwb: 8 issues
+2026-12-18 13:08:29,968 [    INFO] [133/359] sub-Pinky/sub-Pinky_ses-20191106_obj-1oc12ov_behavior.nwb: 8 issues
+2026-12-18 13:08:30,129 [    INFO] [134/359] sub-npI3/sub-npI3_ses-20190420_behavior.nwb: 3 issues
+2026-12-18 13:08:30,132 [    INFO] [135/359] sub-Pinky/sub-Pinky_ses-20191105_obj-8wln54_behavior.nwb: 8 issues
+2026-12-18 13:08:30,262 [    INFO] [136/359] sub-Pinky/sub-Pinky_ses-20191106_obj-12n9rrr_behavior.nwb: 8 issues
+2026-12-18 13:08:31,908 [    INFO] [137/359] sub-npI3/sub-npI3_ses-20190421_behavior+ecephys.nwb: 5 issues
+2026-12-18 13:08:33,807 [    INFO] [138/359] sub-Pinky/sub-Pinky_ses-20191106_obj-98sunb_behavior.nwb: 8 issues
+2026-12-18 13:08:40,771 [    INFO] [139/359] sub-npI3/sub-npI3_ses-20190420_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:08:43,242 [    INFO] [140/359] sub-Pinky/sub-Pinky_ses-20191106_obj-luu3aw_behavior.nwb: 8 issues
+2026-12-18 13:08:43,259 [    INFO] [141/359] sub-Pinky/sub-Pinky_ses-20191106_obj-xjieli_behavior.nwb: 8 issues
+2026-12-18 13:08:43,390 [    INFO] [142/359] sub-Pinky/sub-Pinky_ses-20191106_obj-87nvnm_behavior.nwb: 8 issues
+2026-12-18 13:08:43,409 [    INFO] [143/359] sub-Pinky/sub-Pinky_ses-20191105_obj-zy8lxj_behavior.nwb: 8 issues
+2026-12-18 13:08:43,534 [    INFO] [144/359] sub-Pinky/sub-Pinky_ses-20191106_obj-1qmd5w7_behavior.nwb: 8 issues
+2026-12-18 13:08:43,534 [    INFO] [145/359] sub-Pinky/sub-Pinky_ses-20191106_obj-197rrax_behavior.nwb: 8 issues
+2026-12-18 13:08:43,741 [    INFO] [146/359] sub-Case/sub-Case_ses-20191109_obj-hjz9ec_behavior.nwb: 8 issues
+2026-12-18 13:08:43,743 [    INFO] [147/359] sub-Pinky/sub-Pinky_ses-20191105_obj-188dil4_behavior.nwb: 8 issues
+2026-12-18 13:08:45,528 [    INFO] [148/359] sub-Case/sub-Case_ses-20191109_obj-1i1uw8w_behavior.nwb: 8 issues
+2026-12-18 13:08:45,593 [    INFO] [149/359] sub-Case/sub-Case_ses-20191109_obj-1dpu7bd_behavior.nwb: 8 issues
+2026-12-18 13:08:45,856 [    INFO] [150/359] sub-Case/sub-Case_ses-20191109_obj-era7g6_behavior.nwb: 8 issues
+2026-12-18 13:08:45,937 [    INFO] [151/359] sub-Case/sub-Case_ses-20191109_obj-1dv1ats_behavior.nwb: 8 issues
+2026-12-18 13:08:46,003 [    INFO] [152/359] sub-Case/sub-Case_ses-20191109_obj-1kyfp8i_behavior.nwb: 8 issues
+2026-12-18 13:08:46,084 [    INFO] [153/359] sub-Case/sub-Case_ses-20191109_obj-1aomdb1_behavior.nwb: 8 issues
+2026-12-18 13:08:46,243 [    INFO] [154/359] sub-Case/sub-Case_ses-20191110_behavior.nwb: 8 issues
+2026-12-18 13:08:46,330 [    INFO] [155/359] sub-Case/sub-Case_ses-20191109_obj-f2uuz3_behavior.nwb: 8 issues
+2026-12-18 13:08:47,557 [    INFO] [156/359] sub-Case/sub-Case_ses-20191109_obj-36x5vd_behavior.nwb: 8 issues
+2026-12-18 13:08:47,843 [    INFO] [157/359] sub-Case/sub-Case_ses-20191109_obj-1q111zj_behavior.nwb: 8 issues
+2026-12-18 13:08:47,967 [    INFO] [158/359] sub-Fuschia/sub-Fuschia_ses-20190426_behavior.nwb: 8 issues
+2026-12-18 13:08:48,439 [    INFO] [159/359] sub-Fuschia/sub-Fuschia_ses-20190523_behavior.nwb: 8 issues
+2026-12-18 13:08:48,678 [    INFO] [160/359] sub-Fuschia/sub-Fuschia_ses-20190520_behavior.nwb: 8 issues
+2026-12-18 13:08:48,854 [    INFO] [161/359] sub-Fuschia/sub-Fuschia_ses-20190430_behavior.nwb: 8 issues
+2026-12-18 13:08:48,906 [    INFO] [162/359] sub-Flip/sub-Flip_ses-20190802_behavior.nwb: 8 issues
+2026-12-18 13:08:49,079 [    INFO] [163/359] sub-Flip/sub-Flip_ses-20190816_behavior.nwb: 8 issues
+2026-12-18 13:08:49,975 [    INFO] [164/359] sub-Flip/sub-Flip_ses-20190807_behavior.nwb: 8 issues
+2026-12-18 13:08:50,208 [    INFO] [165/359] sub-Flip/sub-Flip_ses-20190808_behavior.nwb: 8 issues
+2026-12-18 13:08:50,307 [    INFO] [166/359] sub-Flip/sub-Flip_ses-20190812_behavior.nwb: 8 issues
+2026-12-18 13:08:51,035 [    INFO] [167/359] sub-Flip/sub-Flip_ses-20190731_behavior.nwb: 8 issues
+2026-12-18 13:08:51,095 [    INFO] [168/359] sub-Flip/sub-Flip_ses-20191114_behavior.nwb: 8 issues
+2026-12-18 13:08:51,329 [    INFO] [169/359] sub-Flip/sub-Flip_ses-20191001_behavior.nwb: 8 issues
+2026-12-18 13:08:51,459 [    INFO] [170/359] sub-Flip/sub-Flip_ses-20191121_behavior.nwb: 8 issues
+2026-12-18 13:08:51,477 [    INFO] [171/359] sub-Flip/sub-Flip_ses-20191210_behavior.nwb: 8 issues
+2026-12-18 13:08:52,284 [    INFO] [172/359] sub-Flip/sub-Flip_ses-20190729_behavior.nwb: 8 issues
+2026-12-18 13:08:52,566 [    INFO] [173/359] sub-Flip/sub-Flip_ses-20190805_behavior.nwb: 8 issues
+2026-12-18 13:08:52,618 [    INFO] [174/359] sub-Flip/sub-Flip_ses-20191119_behavior.nwb: 8 issues
+2026-12-18 13:08:53,556 [    INFO] [175/359] sub-Lukas/sub-Lukas_ses-20191108_obj-8zg1mc_behavior.nwb: 8 issues
+2026-12-18 13:08:53,666 [    INFO] [176/359] sub-Lukas/sub-Lukas_ses-20191109_obj-mursqf_behavior.nwb: 8 issues
+2026-12-18 13:08:53,718 [    INFO] [177/359] sub-Lukas/sub-Lukas_ses-20191108_obj-15j7dsr_behavior.nwb: 8 issues
+2026-12-18 13:08:53,778 [    INFO] [178/359] sub-Lukas/sub-Lukas_ses-20191108_obj-e5ccjb_behavior.nwb: 8 issues
+2026-12-18 13:08:54,412 [    INFO] [179/359] sub-Lukas/sub-Lukas_ses-20191109_obj-tnt4dg_behavior.nwb: 8 issues
+2026-12-18 13:08:54,641 [    INFO] [180/359] sub-Lukas/sub-Lukas_ses-20191109_obj-1b6fd8_behavior.nwb: 8 issues
+2026-12-18 13:08:54,811 [    INFO] [181/359] sub-Lukas/sub-Lukas_ses-20191108_obj-rbko59_behavior.nwb: 8 issues
+2026-12-18 13:08:55,565 [    INFO] [182/359] sub-Lukas/sub-Lukas_ses-20191108_obj-1x9g7b7_behavior.nwb: 8 issues
+2026-12-18 13:09:11,113 [    INFO] [183/359] sub-npI5/sub-npI5_ses-20190414_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:13,536 [    INFO] [184/359] sub-Lukas/sub-Lukas_ses-20191109_obj-tv693m_behavior.nwb: 8 issues
+2026-12-18 13:09:13,607 [    INFO] [185/359] sub-Lukas/sub-Lukas_ses-20191108_obj-k9oaaj_behavior.nwb: 8 issues
+2026-12-18 13:09:13,737 [    INFO] [186/359] sub-Lukas/sub-Lukas_ses-20191109_obj-1r2ait2_behavior.nwb: 8 issues
+2026-12-18 13:09:13,784 [    INFO] [187/359] sub-Lukas/sub-Lukas_ses-20191108_obj-137muql_behavior.nwb: 8 issues
+2026-12-18 13:09:13,807 [    INFO] [188/359] sub-Lukas/sub-Lukas_ses-20191109_obj-1s5f4jj_behavior.nwb: 7 issues
+2026-12-18 13:09:13,968 [    INFO] [189/359] sub-Lukas/sub-Lukas_ses-20191108_obj-17es8m7_behavior.nwb: 8 issues
+2026-12-18 13:09:14,053 [    INFO] [190/359] sub-Japie/sub-Japie_ses-20191106_obj-10q3av5_behavior.nwb: 8 issues
+2026-12-18 13:09:14,343 [    INFO] [191/359] sub-Japie/sub-Japie_ses-20191105_obj-mfmqki_behavior.nwb: 8 issues
+2026-12-18 13:09:16,032 [    INFO] [192/359] sub-Japie/sub-Japie_ses-20191106_obj-1h2cuhd_behavior.nwb: 8 issues
+2026-12-18 13:09:16,039 [    INFO] [193/359] sub-Japie/sub-Japie_ses-20191105_obj-hti04r_behavior.nwb: 8 issues
+2026-12-18 13:09:16,095 [    INFO] [194/359] sub-Japie/sub-Japie_ses-20191106_obj-nw4jzh_behavior.nwb: 8 issues
+2026-12-18 13:09:16,116 [    INFO] [195/359] sub-Japie/sub-Japie_ses-20191106_obj-vsm8dg_behavior.nwb: 8 issues
+2026-12-18 13:09:16,275 [    INFO] [196/359] sub-Japie/sub-Japie_ses-20191106_obj-8i433p_behavior.nwb: 8 issues
+2026-12-18 13:09:16,577 [    INFO] [197/359] sub-Japie/sub-Japie_ses-20191105_obj-14w5des_behavior.nwb: 8 issues
+2026-12-18 13:09:16,584 [    INFO] [198/359] sub-Japie/sub-Japie_ses-20191105_obj-1u8zdtu_behavior.nwb: 8 issues
+2026-12-18 13:09:16,885 [    INFO] [199/359] sub-Japie/sub-Japie_ses-20191105_obj-xsysy4_behavior.nwb: 8 issues
+2026-12-18 13:09:18,409 [    INFO] [200/359] sub-Japie/sub-Japie_ses-20191106_obj-1l7l8h1_behavior.nwb: 8 issues
+2026-12-18 13:09:18,639 [    INFO] [201/359] sub-Japie/sub-Japie_ses-20191105_obj-1hn5a0m_behavior.nwb: 8 issues
+2026-12-18 13:09:18,710 [    INFO] [202/359] sub-Japie/sub-Japie_ses-20191106_obj-b9nhq6_behavior.nwb: 8 issues
+2026-12-18 13:09:18,783 [    INFO] [203/359] sub-Japie/sub-Japie_ses-20191105_obj-po5cf2_behavior.nwb: 8 issues
+2026-12-18 13:09:18,890 [    INFO] [204/359] sub-Snoopy/sub-Snoopy_ses-20190307_behavior.nwb: 8 issues
+2026-12-18 13:09:19,010 [    INFO] [205/359] sub-Snoopy/sub-Snoopy_ses-20190327_behavior.nwb: 8 issues
+2026-12-18 13:09:19,050 [    INFO] [206/359] sub-Snoopy/sub-Snoopy_ses-20190724_behavior.nwb: 8 issues
+2026-12-18 13:09:19,213 [    INFO] [207/359] sub-Snoopy/sub-Snoopy_ses-20190507_behavior.nwb: 8 issues
+2026-12-18 13:09:20,729 [    INFO] [208/359] sub-Snoopy/sub-Snoopy_ses-20190719_behavior.nwb: 8 issues
+2026-12-18 13:09:20,877 [    INFO] [209/359] sub-Snoopy/sub-Snoopy_ses-20190411_behavior.nwb: 8 issues
+2026-12-18 13:09:20,986 [    INFO] [210/359] sub-Snoopy/sub-Snoopy_ses-20190726_behavior.nwb: 8 issues
+2026-12-18 13:09:21,213 [    INFO] [211/359] sub-Snoopy/sub-Snoopy_ses-20190709_behavior.nwb: 8 issues
+2026-12-18 13:09:21,398 [    INFO] [212/359] sub-Snoopy/sub-Snoopy_ses-20190814_behavior.nwb: 8 issues
+2026-12-18 13:09:21,493 [    INFO] [213/359] sub-Snoopy/sub-Snoopy_ses-20190312_behavior.nwb: 8 issues
+2026-12-18 13:09:21,506 [    INFO] [214/359] sub-Snoopy/sub-Snoopy_ses-20190723_behavior.nwb: 8 issues
+2026-12-18 13:09:21,544 [    INFO] [215/359] sub-Snoopy/sub-Snoopy_ses-20190702_behavior.nwb: 8 issues
+2026-12-18 13:09:23,156 [    INFO] [216/359] sub-Snoopy/sub-Snoopy_ses-20190528_behavior.nwb: 8 issues
+2026-12-18 13:09:23,245 [    INFO] [217/359] sub-Snoopy/sub-Snoopy_ses-20190416_behavior.nwb: 8 issues
+2026-12-18 13:09:23,570 [    INFO] [218/359] sub-Snoopy/sub-Snoopy_ses-20190510_behavior.nwb: 8 issues
+2026-12-18 13:09:23,661 [    INFO] [219/359] sub-Snoopy/sub-Snoopy_ses-20190412_behavior.nwb: 8 issues
+2026-12-18 13:09:23,721 [    INFO] [220/359] sub-Snoopy/sub-Snoopy_ses-20190711_behavior.nwb: 8 issues
+2026-12-18 13:09:24,136 [    INFO] [221/359] sub-Snoopy/sub-Snoopy_ses-20190801_behavior.nwb: 8 issues
+2026-12-18 13:09:24,198 [    INFO] [222/359] sub-Snoopy/sub-Snoopy_ses-20190627_behavior.nwb: 8 issues
+2026-12-18 13:09:24,292 [    INFO] [223/359] sub-Snoopy/sub-Snoopy_ses-20190624_behavior.nwb: 8 issues
+2026-12-18 13:09:25,395 [    INFO] [224/359] sub-Snoopy/sub-Snoopy_ses-20190529_behavior.nwb: 8 issues
+2026-12-18 13:09:25,668 [    INFO] [225/359] sub-Snoopy/sub-Snoopy_ses-20190625_behavior.nwb: 8 issues
+2026-12-18 13:09:25,813 [    INFO] [226/359] sub-Snoopy/sub-Snoopy_ses-20190509_behavior.nwb: 8 issues
+2026-12-18 13:09:26,017 [    INFO] [227/359] sub-Snoopy/sub-Snoopy_ses-20190313_behavior.nwb: 8 issues
+2026-12-18 13:09:26,131 [    INFO] [228/359] sub-Snoopy/sub-Snoopy_ses-20190619_behavior.nwb: 8 issues
+2026-12-18 13:09:26,510 [    INFO] [229/359] sub-Snoopy/sub-Snoopy_ses-20190506_behavior.nwb: 8 issues
+2026-12-18 13:09:26,757 [    INFO] [230/359] sub-Snoopy/sub-Snoopy_ses-20190816_behavior.nwb: 8 issues
+2026-12-18 13:09:27,010 [    INFO] [231/359] sub-Snoopy/sub-Snoopy_ses-20190531_behavior.nwb: 8 issues
+2026-12-18 13:09:27,581 [    INFO] [232/359] sub-Snoopy/sub-Snoopy_ses-20190321_behavior.nwb: 8 issues
+2026-12-18 13:09:27,957 [    INFO] [233/359] sub-Snoopy/sub-Snoopy_ses-20190703_behavior.nwb: 8 issues
+2026-12-18 13:09:28,104 [    INFO] [234/359] sub-Snoopy/sub-Snoopy_ses-20190408_behavior.nwb: 8 issues
+2026-12-18 13:09:28,309 [    INFO] [235/359] sub-Snoopy/sub-Snoopy_ses-20190620_behavior.nwb: 8 issues
+2026-12-18 13:09:28,501 [    INFO] [236/359] sub-Snoopy/sub-Snoopy_ses-20190308_behavior.nwb: 8 issues
+2026-12-18 13:09:29,440 [    INFO] [237/359] sub-npJ4/sub-npJ4_ses-20190511_behavior.nwb: 3 issues
+2026-12-18 13:09:29,979 [    INFO] [238/359] sub-Daisy/sub-Daisy_ses-20190426_behavior.nwb: 8 issues
+2026-12-18 13:09:30,093 [    INFO] [239/359] sub-Daisy/sub-Daisy_ses-20190425_behavior.nwb: 8 issues
+2026-12-18 13:09:30,165 [    INFO] [240/359] sub-Daisy/sub-Daisy_ses-20190513_behavior.nwb: 8 issues
+2026-12-18 13:09:30,520 [    INFO] [241/359] sub-Daisy/sub-Daisy_ses-20190520_behavior.nwb: 8 issues
+2026-12-18 13:09:30,718 [    INFO] [242/359] sub-Daisy/sub-Daisy_ses-20190508_behavior.nwb: 8 issues
+2026-12-18 13:09:31,321 [    INFO] [243/359] sub-Daisy/sub-Daisy_ses-20190501_behavior.nwb: 8 issues
+2026-12-18 13:09:45,351 [    INFO] [244/359] sub-npJ4/sub-npJ4_ses-20190512_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:46,325 [    INFO] [245/359] sub-npJ4/sub-npJ4_ses-20190511_behavior+ecephys.nwb: 4 issues
+2026-12-18 13:09:48,697 [    INFO] [246/359] sub-Daisy/sub-Daisy_ses-20190607_behavior.nwb: 8 issues
+2026-12-18 13:09:48,887 [    INFO] [247/359] sub-Daisy/sub-Daisy_ses-20190521_behavior.nwb: 8 issues
+2026-12-18 13:09:49,141 [    INFO] [248/359] sub-Daisy/sub-Daisy_ses-20190430_behavior.nwb: 8 issues
+2026-12-18 13:09:49,142 [    INFO] [249/359] sub-Daisy/sub-Daisy_ses-20190510_behavior.nwb: 8 issues
+2026-12-18 13:09:49,174 [    INFO] [250/359] sub-Daisy/sub-Daisy_ses-20190506_behavior.nwb: 8 issues
+2026-12-18 13:09:49,182 [    INFO] [251/359] sub-Daisy/sub-Daisy_ses-20190502_behavior.nwb: 8 issues
+2026-12-18 13:09:49,213 [    INFO] [252/359] sub-Daisy/sub-Daisy_ses-20190509_behavior.nwb: 8 issues
+2026-12-18 13:09:49,291 [    INFO] [253/359] sub-Daisy/sub-Daisy_ses-20190523_behavior.nwb: 8 issues
+2026-12-18 13:09:50,974 [    INFO] [254/359] sub-Orchid/sub-Orchid_ses-20190503_behavior.nwb: 8 issues
+2026-12-18 13:09:51,388 [    INFO] [255/359] sub-Orchid/sub-Orchid_ses-20190506_behavior.nwb: 8 issues
+2026-12-18 13:09:51,405 [    INFO] [256/359] sub-Orchid/sub-Orchid_ses-20190512_behavior.nwb: 8 issues
+2026-12-18 13:09:51,678 [    INFO] [257/359] sub-Orchid/sub-Orchid_ses-20190501_behavior.nwb: 8 issues
+2026-12-18 13:09:51,693 [    INFO] [258/359] sub-Orchid/sub-Orchid_ses-20190425_behavior.nwb: 8 issues
+2026-12-18 13:09:51,856 [    INFO] [259/359] sub-Orchid/sub-Orchid_ses-20190513_behavior.nwb: 8 issues
+2026-12-18 13:09:52,085 [    INFO] [260/359] sub-Orchid/sub-Orchid_ses-20190424_behavior.nwb: 8 issues
+2026-12-18 13:09:52,090 [    INFO] [261/359] sub-Orchid/sub-Orchid_ses-20190502_behavior.nwb: 8 issues
+2026-12-18 13:09:53,265 [    INFO] [262/359] sub-Orchid/sub-Orchid_ses-20190521_behavior.nwb: 8 issues
+2026-12-18 13:09:53,775 [    INFO] [263/359] sub-Orchid/sub-Orchid_ses-20190509_behavior.nwb: 8 issues
+2026-12-18 13:09:53,797 [    INFO] [264/359] sub-Orchid/sub-Orchid_ses-20190508_behavior.nwb: 7 issues
+2026-12-18 13:09:54,110 [    INFO] [265/359] sub-Orchid/sub-Orchid_ses-20190520_behavior.nwb: 8 issues
+2026-12-18 13:09:54,158 [    INFO] [266/359] sub-Orchid/sub-Orchid_ses-20190430_behavior.nwb: 8 issues
+2026-12-18 13:09:54,339 [    INFO] [267/359] sub-Dorian/sub-Dorian_ses-20191110_obj-milwb3_behavior.nwb: 8 issues
+2026-12-18 13:09:54,518 [    INFO] [268/359] sub-Dorian/sub-Dorian_ses-20191111_obj-tpxaw8_behavior.nwb: 8 issues
+2026-12-18 13:09:54,584 [    INFO] [269/359] sub-Dorian/sub-Dorian_ses-20191110_obj-12jluf8_behavior.nwb: 8 issues
+2026-12-18 13:09:55,537 [    INFO] [270/359] sub-Dorian/sub-Dorian_ses-20191111_obj-ybom15_behavior.nwb: 8 issues
+2026-12-18 13:09:55,898 [    INFO] [271/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1movwlw_behavior.nwb: 8 issues
+2026-12-18 13:09:56,171 [    INFO] [272/359] sub-Dorian/sub-Dorian_ses-20191109_obj-17yzwwn_behavior.nwb: 8 issues
+2026-12-18 13:09:56,448 [    INFO] [273/359] sub-Dorian/sub-Dorian_ses-20191110_obj-dultb0_behavior.nwb: 8 issues
+2026-12-18 13:09:56,644 [    INFO] [274/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1uu082k_behavior.nwb: 8 issues
+2026-12-18 13:09:56,777 [    INFO] [275/359] sub-Dorian/sub-Dorian_ses-20191109_obj-16rr0l0_behavior.nwb: 8 issues
+2026-12-18 13:09:56,867 [    INFO] [276/359] sub-Dorian/sub-Dorian_ses-20191109_obj-f59zci_behavior.nwb: 8 issues
+2026-12-18 13:09:57,223 [    INFO] [277/359] sub-Dorian/sub-Dorian_ses-20191109_obj-y2g78n_behavior.nwb: 8 issues
+2026-12-18 13:09:57,839 [    INFO] [278/359] sub-Dorian/sub-Dorian_ses-20191110_obj-mf6bio_behavior.nwb: 8 issues
+2026-12-18 13:09:58,187 [    INFO] [279/359] sub-Dorian/sub-Dorian_ses-20191109_obj-1ntvct9_behavior.nwb: 8 issues
+2026-12-18 13:09:58,495 [    INFO] [280/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1x4pq7u_behavior.nwb: 8 issues
+2026-12-18 13:09:58,901 [    INFO] [281/359] sub-Dorian/sub-Dorian_ses-20191110_obj-uldp4f_behavior.nwb: 8 issues
+2026-12-18 13:09:59,120 [    INFO] [282/359] sub-Dorian/sub-Dorian_ses-20191109_obj-uf981b_behavior.nwb: 7 issues
+2026-12-18 13:09:59,140 [    INFO] [283/359] sub-Dorian/sub-Dorian_ses-20191109_obj-w7epam_behavior.nwb: 8 issues
+2026-12-18 13:09:59,233 [    INFO] [284/359] sub-Dorian/sub-Dorian_ses-20191110_obj-6dlz2s_behavior.nwb: 8 issues
+2026-12-18 13:09:59,521 [    INFO] [285/359] sub-Dorian/sub-Dorian_ses-20191111_obj-1ezfuhs_behavior.nwb: 8 issues
+2026-12-18 13:10:00,296 [    INFO] [286/359] sub-Dorian/sub-Dorian_ses-20191109_obj-1xk9h3b_behavior.nwb: 8 issues
+2026-12-18 13:10:00,555 [    INFO] [287/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1881hs0_behavior.nwb: 8 issues
+2026-12-18 13:10:00,688 [    INFO] [288/359] sub-Dorian/sub-Dorian_ses-20191111_obj-1uxws40_behavior.nwb: 8 issues
+2026-12-18 13:10:01,341 [    INFO] [289/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1tlodz7_behavior.nwb: 8 issues
+2026-12-18 13:10:01,381 [    INFO] [290/359] sub-Dorian/sub-Dorian_ses-20191110_obj-b2zojj_behavior.nwb: 8 issues
+2026-12-18 13:10:01,682 [    INFO] [291/359] sub-Dorian/sub-Dorian_ses-20191110_obj-vacba1_behavior.nwb: 8 issues
+2026-12-18 13:10:01,899 [    INFO] [292/359] sub-Dorian/sub-Dorian_ses-20191110_obj-h79p31_behavior.nwb: 8 issues
+2026-12-18 13:10:02,029 [    INFO] [293/359] sub-Dorian/sub-Dorian_ses-20191109_obj-hka0xx_behavior.nwb: 8 issues
+2026-12-18 13:10:02,799 [    INFO] [294/359] sub-Dorian/sub-Dorian_ses-20191110_obj-1dyh51t_behavior.nwb: 8 issues
+2026-12-18 13:10:03,017 [    INFO] [295/359] sub-Dorian/sub-Dorian_ses-20191111_obj-1e7otef_behavior.nwb: 8 issues
+2026-12-18 13:10:03,227 [    INFO] [296/359] sub-Dorian/sub-Dorian_ses-20191110_obj-15kpiha_behavior.nwb: 7 issues
+2026-12-18 13:10:03,272 [    INFO] [297/359] sub-Dorian/sub-Dorian_ses-20191111_obj-jvrr1t_behavior.nwb: 8 issues
+2026-12-18 13:10:03,644 [    INFO] [298/359] sub-Dorian/sub-Dorian_ses-20191109_obj-12dm2u_behavior.nwb: 8 issues
+2026-12-18 13:10:04,123 [    INFO] [299/359] sub-Dorian/sub-Dorian_ses-20191110_obj-eu13rc_behavior.nwb: 8 issues
+2026-12-18 13:10:04,460 [    INFO] [300/359] sub-Rascal/sub-Rascal_ses-20190617_behavior.nwb: 8 issues
+2026-12-18 13:10:04,549 [    INFO] [301/359] sub-Rascal/sub-Rascal_ses-20190619_behavior.nwb: 8 issues
+2026-12-18 13:10:05,338 [    INFO] [302/359] sub-Rascal/sub-Rascal_ses-20190618_behavior.nwb: 8 issues
+2026-12-18 13:10:05,414 [    INFO] [303/359] sub-Rascal/sub-Rascal_ses-20190624_behavior.nwb: 8 issues
+2026-12-18 13:10:05,673 [    INFO] [304/359] sub-Rascal/sub-Rascal_ses-20190614_behavior.nwb: 8 issues
+2026-12-18 13:10:05,727 [    INFO] [305/359] sub-Rascal/sub-Rascal_ses-20190531_behavior.nwb: 8 issues
+2026-12-18 13:10:06,042 [    INFO] [306/359] sub-Rascal/sub-Rascal_ses-20190605_behavior.nwb: 8 issues
+2026-12-18 13:10:06,472 [    INFO] [307/359] sub-Rascal/sub-Rascal_ses-20190604_behavior.nwb: 8 issues
+2026-12-18 13:10:06,822 [    INFO] [308/359] sub-Rascal/sub-Rascal_ses-20190611_behavior.nwb: 8 issues
+2026-12-18 13:10:07,021 [    INFO] [309/359] sub-Rascal/sub-Rascal_ses-20190626_behavior.nwb: 8 issues
+2026-12-18 13:10:07,600 [    INFO] [310/359] sub-Rascal/sub-Rascal_ses-20190805_behavior.nwb: 8 issues
+2026-12-18 13:10:07,814 [    INFO] [311/359] sub-Rascal/sub-Rascal_ses-20190625_behavior.nwb: 8 issues
+2026-12-18 13:10:08,048 [    INFO] [312/359] sub-Rascal/sub-Rascal_ses-20190708_behavior.nwb: 8 issues
+2026-12-18 13:10:08,351 [    INFO] [313/359] sub-Rascal/sub-Rascal_ses-20190711_behavior.nwb: 8 issues
+2026-12-18 13:10:08,381 [    INFO] [314/359] sub-Rascal/sub-Rascal_ses-20190701_behavior.nwb: 8 issues
+2026-12-18 13:10:08,748 [    INFO] [315/359] sub-Rascal/sub-Rascal_ses-20190712_behavior.nwb: 8 issues
+2026-12-18 13:10:09,188 [    INFO] [316/359] sub-Rascal/sub-Rascal_ses-20190628_behavior.nwb: 8 issues
+2026-12-18 13:10:09,439 [    INFO] [317/359] sub-Rascal/sub-Rascal_ses-20190613_behavior.nwb: 7 issues
+2026-12-18 13:10:09,799 [    INFO] [318/359] sub-Rascal/sub-Rascal_ses-20190612_behavior.nwb: 8 issues
+2026-12-18 13:10:10,211 [    INFO] [319/359] sub-Rascal/sub-Rascal_ses-20190710_behavior.nwb: 8 issues
+2026-12-18 13:10:10,361 [    INFO] [320/359] sub-Rascal/sub-Rascal_ses-20190716_behavior.nwb: 8 issues
+2026-12-18 13:10:10,733 [    INFO] [321/359] sub-Ringo/sub-Ringo_ses-20190731_behavior.nwb: 8 issues
+2026-12-18 13:10:10,834 [    INFO] [322/359] sub-Rascal/sub-Rascal_ses-20190802_behavior.nwb: 8 issues
+2026-12-18 13:10:11,307 [    INFO] [323/359] sub-Ringo/sub-Ringo_ses-20190810_behavior.nwb: 8 issues
+2026-12-18 13:10:11,860 [    INFO] [324/359] sub-Ringo/sub-Ringo_ses-20190813_behavior.nwb: 8 issues
+2026-12-18 13:10:11,959 [    INFO] [325/359] sub-Ringo/sub-Ringo_ses-20190807_behavior.nwb: 8 issues
+2026-12-18 13:10:12,326 [    INFO] [326/359] sub-Ringo/sub-Ringo_ses-20190812_behavior.nwb: 8 issues
+2026-12-18 13:10:12,693 [    INFO] [327/359] sub-Ringo/sub-Ringo_ses-20190806_behavior.nwb: 8 issues
+2026-12-18 13:10:12,995 [    INFO] [328/359] sub-Ringo/sub-Ringo_ses-20190811_behavior.nwb: 8 issues
+2026-12-18 13:10:13,268 [    INFO] [329/359] sub-Ringo/sub-Ringo_ses-20190814_behavior.nwb: 8 issues
+2026-12-18 13:10:13,303 [    INFO] [330/359] sub-Ringo/sub-Ringo_ses-20190804_behavior.nwb: 8 issues
+2026-12-18 13:10:13,627 [    INFO] [331/359] sub-Ringo/sub-Ringo_ses-20190803_behavior.nwb: 8 issues
+2026-12-18 13:10:14,054 [    INFO] [332/359] sub-Ringo/sub-Ringo_ses-20190729_behavior.nwb: 8 issues
+2026-12-18 13:10:14,554 [    INFO] [333/359] sub-Magnolia/sub-Magnolia_ses-20190119_behavior.nwb: 8 issues
+2026-12-18 13:10:14,601 [    INFO] [334/359] sub-Magnolia/sub-Magnolia_ses-20190202_behavior.nwb: 8 issues
+2026-12-18 13:10:15,245 [    INFO] [335/359] sub-Magnolia/sub-Magnolia_ses-20190212_behavior.nwb: 8 issues
+2026-12-18 13:10:15,412 [    INFO] [336/359] sub-Magnolia/sub-Magnolia_ses-20190201_behavior.nwb: 8 issues
+2026-12-18 13:10:15,764 [    INFO] [337/359] sub-Camelia/sub-Camelia_ses-20190116_behavior.nwb: 8 issues
+2026-12-18 13:10:15,828 [    INFO] [338/359] sub-Barbara/sub-Barbara_ses-20190618_behavior.nwb: 8 issues
+2026-12-18 13:10:15,894 [    INFO] [339/359] sub-Camelia/sub-Camelia_ses-20190212_behavior.nwb: 8 issues
+2026-12-18 13:10:16,395 [    INFO] [340/359] sub-Barbara/sub-Barbara_ses-20190504_behavior.nwb: 8 issues
+2026-12-18 13:10:17,033 [    INFO] [341/359] sub-Barbara/sub-Barbara_ses-20190506_behavior.nwb: 8 issues
+2026-12-18 13:10:17,065 [    INFO] [342/359] sub-Barbara/sub-Barbara_ses-20190511_behavior.nwb: 8 issues
+2026-12-18 13:10:17,598 [    INFO] [343/359] sub-Barbara/sub-Barbara_ses-20190526_behavior.nwb: 8 issues
+2026-12-18 13:10:17,599 [    INFO] [344/359] sub-Barbara/sub-Barbara_ses-20190508_behavior.nwb: 8 issues
+2026-12-18 13:10:18,089 [    INFO] [345/359] sub-Barbara/sub-Barbara_ses-20190505_behavior.nwb: 8 issues
+2026-12-18 13:10:18,187 [    INFO] [346/359] sub-Barbara/sub-Barbara_ses-20190429_behavior.nwb: 8 issues
+2026-12-18 13:10:18,427 [    INFO] [347/359] sub-Barbara/sub-Barbara_ses-20190617_behavior.nwb: 8 issues
+2026-12-18 13:10:18,603 [    INFO] [348/359] sub-Barbara/sub-Barbara_ses-20190509_behavior.nwb: 8 issues
+2026-12-18 13:10:19,586 [    INFO] [349/359] sub-Barbara/sub-Barbara_ses-20190602_behavior.nwb: 8 issues
+2026-12-18 13:10:19,717 [    INFO] [350/359] sub-Barbara/sub-Barbara_ses-20190521_behavior.nwb: 8 issues
+2026-12-18 13:10:19,868 [    INFO] [351/359] sub-Barbara/sub-Barbara_ses-20190522_behavior.nwb: 8 issues
+2026-12-18 13:10:20,185 [    INFO] [352/359] sub-Barbara/sub-Barbara_ses-20190616_behavior.nwb: 8 issues
+2026-12-18 13:10:20,331 [    INFO] [353/359] sub-Barbara/sub-Barbara_ses-20190610_behavior.nwb: 8 issues
+2026-12-18 13:10:20,434 [    INFO] [354/359] sub-Barbara/sub-Barbara_ses-20190622_behavior.nwb: 8 issues
+2026-12-18 13:10:20,692 [    INFO] [355/359] sub-Barbara/sub-Barbara_ses-20190611_behavior.nwb: 8 issues
+2026-12-18 13:10:20,954 [    INFO] [356/359] sub-Barbara/sub-Barbara_ses-20190502_behavior.nwb: 8 issues
+2026-12-18 13:10:21,533 [    INFO] [357/359] sub-Barbara/sub-Barbara_ses-20190605_behavior.nwb: 8 issues
+2026-12-18 13:10:21,645 [    INFO] [358/359] sub-Barbara/sub-Barbara_ses-20190603_behavior.nwb: 8 issues
+2026-12-18 13:10:21,803 [    INFO] [359/359] sub-Barbara/sub-Barbara_ses-20190430_behavior.nwb: 8 issues
+2026-12-18 13:10:22,985 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 3142
+By severity:
+  ERROR: 1041
+  WARNING: 1742
+  INFO: 359
+By validator:
+  nwbinspector: 2783
+  dandi: 359
+By standard:
+  N/A: 2783
+  DANDI-LAYOUT: 359
+2026-12-18 13:10:22,987 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.06.40Z-3826.log
+2026-12-18 13:10:23,697 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.10.23Z-81680.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
